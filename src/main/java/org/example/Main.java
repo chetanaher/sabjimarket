@@ -77,6 +77,8 @@ public class Main {
         String json = mapper.writerWithDefaultPrettyPrinter().writeValueAsString(jsonOutput);
         System.out.println(json);
 
+
+
         // Save to Excel
         saveToExcel(commodities);
        // You can save this to DB or file
